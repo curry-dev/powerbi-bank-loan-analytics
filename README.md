@@ -27,6 +27,22 @@ flowchart LR
 
 I use loan status to distinguish fully paid and current loans from charged-off loans. This is a descriptive classification, not a predictive credit-risk model. Amount received includes repayments and is not a measure of profit.
 
+## Dashboard screenshots
+
+These screenshots show my original report, which used 38,576 loan records. The public fictional dataset contains 240 records, so its KPI values will differ.
+
+### Summary
+
+![Summary dashboard](screenshots/summary.webp)
+
+### Overview
+
+![Overview dashboard](screenshots/overview.webp)
+
+### Details
+
+The details page supports individual loan analysis. The row-level screenshot is kept private because it displays original loan identifiers and financial records.
+
 ## Reproduce the report
 
 The public dataset contains 240 independently generated fictional loans with the same column structure. The original report and loan-level records are kept private. Follow [the setup guide](docs/setup.md) and [DAX definitions](dax/measures.md) to recreate the report in Power BI Desktop. The public recreation has not been executed in Desktop.
