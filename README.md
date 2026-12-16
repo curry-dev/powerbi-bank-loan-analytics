@@ -33,15 +33,15 @@ These screenshots show my report using 38,576 loan records.
 
 ### Summary
 
-![Summary dashboard](screenshots/summary.webp)
+![Summary dashboard](screenshots/summary.png)
 
 ### Overview
 
-![Overview dashboard](screenshots/overview.webp)
+![Overview dashboard](screenshots/overview.png)
 
 ### Details
 
-![Details dashboard](screenshots/details.webp)
+![Details dashboard](screenshots/details.png)
 
 ## Reproduce the report
 
