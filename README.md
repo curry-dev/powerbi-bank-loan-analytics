@@ -29,7 +29,7 @@ I use loan status to distinguish fully paid and current loans from charged-off l
 
 ## Dashboard screenshots
 
-These screenshots show my original report, which used 38,576 loan records. The public fictional dataset contains 240 records, so its KPI values will differ.
+These screenshots show my report using 38,576 loan records.
 
 ### Summary
 
@@ -41,11 +41,11 @@ These screenshots show my original report, which used 38,576 loan records. The p
 
 ### Details
 
-The details page supports individual loan analysis. The row-level screenshot is kept private because it displays original loan identifiers and financial records.
+![Details dashboard](screenshots/details.webp)
 
 ## Reproduce the report
 
-The public dataset contains 240 independently generated fictional loans with the same column structure. The original report and loan-level records are kept private. Follow [the setup guide](docs/setup.md) and [DAX definitions](dax/measures.md) to recreate the report in Power BI Desktop. The public recreation has not been executed in Desktop.
+Open [the Power BI report](report/bank-loan.pbix) in Power BI Desktop. The original dataset is in `data/financial_loan.csv`. Update the Power Query source path before refreshing. The [setup guide](docs/setup.md) and [DAX definitions](dax/measures.md) describe how to recreate the report. The report has not been retested in Desktop.
 
 ## Improvements
 
